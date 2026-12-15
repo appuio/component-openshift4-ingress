@@ -2,6 +2,7 @@ apiVersion: espejote.io/v1alpha1
 kind: ManagedResource
 metadata:
   annotations:
+    argocd.argoproj.io/sync-options: SkipDryRunOnMissingResource=true
     syn.tools/description: |
       Patches the default namespace to add the hostNetwork policy group.
   labels:
